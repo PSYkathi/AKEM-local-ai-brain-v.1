@@ -1,0 +1,555 @@
+{
+  "geography": {
+    "france": {
+      "value": "France is a country in Western Europe. Its capital is Paris. Population approximately 68 million.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.952714",
+      "access_count": 0
+    },
+    "paris": {
+      "value": "Paris is the capital city of France. Known as the City of Light.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.953341",
+      "access_count": 3
+    },
+    "germany": {
+      "value": "Germany is a country in Central Europe. Its capital is Berlin. Population approximately 84 million.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.953707",
+      "access_count": 0
+    },
+    "berlin": {
+      "value": "Berlin is the capital city of Germany.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.954248",
+      "access_count": 0
+    },
+    "japan": {
+      "value": "Japan is an island nation in East Asia. Its capital is Tokyo. Known for technology, culture, and cuisine.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.954578",
+      "access_count": 3
+    },
+    "tokyo": {
+      "value": "Tokyo is the capital city of Japan and one of the most populous cities in the world.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.954877",
+      "access_count": 0
+    },
+    "usa": {
+      "value": "The United States of America is a country in North America. Its capital is Washington D.C. It has 50 states.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.955167",
+      "access_count": 0
+    },
+    "washington dc": {
+      "value": "Washington D.C. is the capital of the United States of America.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.955443",
+      "access_count": 0
+    },
+    "uk": {
+      "value": "The United Kingdom is a country in Northwestern Europe. Its capital is London. Comprises England, Scotland, Wales, and Northern Ireland.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.955703",
+      "access_count": 0
+    },
+    "london": {
+      "value": "London is the capital city of the United Kingdom.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.955966",
+      "access_count": 0
+    },
+    "china": {
+      "value": "China is the most populous country in the world located in East Asia. Capital is Beijing. Has the second largest economy.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.956257",
+      "access_count": 0
+    },
+    "beijing": {
+      "value": "Beijing is the capital city of China.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.956542",
+      "access_count": 0
+    },
+    "india": {
+      "value": "India is a country in South Asia. Its capital is New Delhi. Second most populous country with over 1.4 billion people.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.956820",
+      "access_count": 0
+    },
+    "new delhi": {
+      "value": "New Delhi is the capital city of India.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.957099",
+      "access_count": 0
+    },
+    "australia": {
+      "value": "Australia is a country and continent in the Southern Hemisphere. Capital is Canberra. Known for unique wildlife.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.957401",
+      "access_count": 3
+    },
+    "canberra": {
+      "value": "Canberra is the capital city of Australia.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.957692",
+      "access_count": 0
+    },
+    "brazil": {
+      "value": "Brazil is the largest country in South America. Its capital is Brasilia. Has the Amazon rainforest.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.958001",
+      "access_count": 0
+    },
+    "russia": {
+      "value": "Russia is the largest country in the world by area, covering approximately 17.1 million square kilometers. Its capital is Moscow.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.958663",
+      "access_count": 0
+    },
+    "biggest country": {
+      "value": "Russia is the largest country in the world by area, covering approximately 17.1 million square kilometers.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.959729",
+      "access_count": 0
+    },
+    "largest country": {
+      "value": "Russia is the largest country in the world by area, covering approximately 17.1 million square kilometers.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.960151",
+      "access_count": 0
+    },
+    "smallest country": {
+      "value": "Vatican City is the smallest country in the world by area, located within Rome, Italy.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.961073",
+      "access_count": 0
+    },
+    "moscow": {
+      "value": "Moscow is the capital city of Russia and the largest city in Europe.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.961606",
+      "access_count": 0
+    },
+    "canada": {
+      "value": "Canada is the second largest country in the world by area, located in North America. Its capital is Ottawa.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.962175",
+      "access_count": 0
+    },
+    "africa": {
+      "value": "Africa is the world's second largest continent with 54 countries and over 1.4 billion people.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.962860",
+      "access_count": 0
+    },
+    "europe": {
+      "value": "Europe is a continent comprising approximately 44 countries. Known for its rich history and culture.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.963266",
+      "access_count": 3
+    },
+    "asia": {
+      "value": "Asia is the world's largest continent both by area and population, home to over 4.7 billion people.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.963655",
+      "access_count": 0
+    }
+  },
+  "science": {
+    "gravity": {
+      "value": "Gravity is the force that attracts objects toward one another. On Earth it pulls objects at 9.8 meters per second squared. Described by Newton and later Einstein.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.964033",
+      "access_count": 6
+    },
+    "speed of light": {
+      "value": "The speed of light in a vacuum is approximately 299,792,458 meters per second. Nothing can travel faster.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.964406",
+      "access_count": 0
+    },
+    "atom": {
+      "value": "An atom is the smallest unit of matter that retains the properties of an element. Made of protons, neutrons, and electrons.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.964790",
+      "access_count": 0
+    },
+    "dna": {
+      "value": "DNA stands for Deoxyribonucleic Acid. It carries the genetic information of all living organisms and determines inherited traits.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.965167",
+      "access_count": 0
+    },
+    "evolution": {
+      "value": "Evolution is the process of gradual change in species over generations through natural selection, as described by Charles Darwin.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.965697",
+      "access_count": 0
+    },
+    "photosynthesis": {
+      "value": "Photosynthesis is the process by which plants convert sunlight, water, and carbon dioxide into glucose and oxygen.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.966164",
+      "access_count": 0
+    },
+    "quantum physics": {
+      "value": "Quantum physics studies matter and energy at the smallest scales. It describes behavior that classical physics cannot explain, including wave-particle duality.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.966593",
+      "access_count": 0
+    },
+    "relativity": {
+      "value": "Einstein's theory of relativity describes how space, time, and gravity are connected. Special relativity gives us E equals mc squared.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.967010",
+      "access_count": 3
+    },
+    "black hole": {
+      "value": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape its event horizon.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.967435",
+      "access_count": 3
+    },
+    "big bang": {
+      "value": "The Big Bang theory states the universe began approximately 13.8 billion years ago from an extremely hot and dense state.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.967873",
+      "access_count": 0
+    },
+    "periodic table": {
+      "value": "The periodic table organizes all 118 known chemical elements by atomic number and chemical properties.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.968301",
+      "access_count": 3
+    },
+    "newton laws": {
+      "value": "Newton's three laws of motion: First - objects stay at rest unless acted upon. Second - Force equals mass times acceleration. Third - every action has an equal and opposite reaction.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.968764",
+      "access_count": 3
+    },
+    "einstein": {
+      "value": "Albert Einstein was a German-born theoretical physicist who developed the theory of relativity. Born 1879, died 1955. Awarded the Nobel Prize in Physics in 1921.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.969964",
+      "access_count": 0
+    }
+  },
+  "people": {
+    "einstein": {
+      "value": "Albert Einstein was a German-born theoretical physicist. He developed the theory of relativity and the famous equation E equals mc squared. Born March 14 1879, died April 18 1955. Won the Nobel Prize in Physics in 1921.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.970963",
+      "access_count": 0
+    },
+    "newton": {
+      "value": "Isaac Newton was an English mathematician and physicist. He formulated the laws of motion and universal gravitation. Born 1643, died 1727.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.971576",
+      "access_count": 0
+    },
+    "darwin": {
+      "value": "Charles Darwin was an English naturalist who developed the theory of evolution by natural selection. Born 1809, died 1882.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.972077",
+      "access_count": 0
+    },
+    "tesla": {
+      "value": "Nikola Tesla was a Serbian-American inventor and electrical engineer. Known for his work on alternating current electricity. Born 1856, died 1943.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.972555",
+      "access_count": 3
+    },
+    "shakespeare": {
+      "value": "William Shakespeare was an English playwright and poet. Considered the greatest writer in the English language. Born 1564, died 1616.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.973061",
+      "access_count": 0
+    }
+  },
+  "mathematics": {
+    "pi": {
+      "value": "Pi is approximately 3.14159265. It is the ratio of a circle's circumference to its diameter. It is an irrational number.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.973648",
+      "access_count": 0
+    },
+    "pythagorean theorem": {
+      "value": "In a right triangle, the square of the hypotenuse equals the sum of squares of the other two sides. Written as a squared plus b squared equals c squared.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.974175",
+      "access_count": 2
+    },
+    "prime number": {
+      "value": "A prime number is a number greater than 1 that has no divisors other than 1 and itself. Examples include 2, 3, 5, 7, 11, 13, 17.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.974686",
+      "access_count": 4
+    },
+    "fibonacci": {
+      "value": "The Fibonacci sequence is a series where each number is the sum of the two preceding ones: 0, 1, 1, 2, 3, 5, 8, 13, 21...",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.975203",
+      "access_count": 0
+    },
+    "infinity": {
+      "value": "Infinity is a concept describing something without any bound or limit. It is not a real number but a mathematical concept.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.975742",
+      "access_count": 0
+    },
+    "zero": {
+      "value": "Zero is the integer denoting the absence of quantity. It is neither positive nor negative. Its invention was revolutionary in mathematics.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.976272",
+      "access_count": 0
+    },
+    "algebra": {
+      "value": "Algebra is the branch of mathematics dealing with symbols and the rules for manipulating those symbols to solve equations.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.976855",
+      "access_count": 0
+    },
+    "calculus": {
+      "value": "Calculus is the mathematical study of continuous change. Developed independently by Newton and Leibniz. Has two branches: differential and integral.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.977396",
+      "access_count": 0
+    }
+  },
+  "technology": {
+    "artificial intelligence": {
+      "value": "Artificial Intelligence is the simulation of human intelligence by machines. It includes learning, reasoning, problem solving, and self-correction.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.977957",
+      "access_count": 4
+    },
+    "machine learning": {
+      "value": "Machine learning is a subset of AI where systems automatically learn and improve from experience without being explicitly programmed for each task.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.978508",
+      "access_count": 2
+    },
+    "neural network": {
+      "value": "A neural network is a computing system inspired by biological brains. It consists of layers of interconnected nodes that process information.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.979068",
+      "access_count": 0
+    },
+    "python": {
+      "value": "Python is a high level programming language known for its simplicity and readability. Widely used in AI, data science, and web development. Created by Guido van Rossum.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.979647",
+      "access_count": 3
+    },
+    "internet": {
+      "value": "The internet is a global network of computers that communicate using standardized protocols. It connects billions of devices worldwide.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.980214",
+      "access_count": 0
+    },
+    "algorithm": {
+      "value": "An algorithm is a step by step set of instructions for solving a problem or accomplishing a task. The foundation of all computing.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.980813",
+      "access_count": 0
+    },
+    "cpu": {
+      "value": "A CPU or Central Processing Unit is the primary component of a computer that executes instructions. Often called the brain of the computer.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.981400",
+      "access_count": 0
+    },
+    "ram": {
+      "value": "RAM or Random Access Memory is temporary storage that a computer uses while running programs. It is much faster than hard drive storage.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.981978",
+      "access_count": 2
+    },
+    "operating system": {
+      "value": "An operating system manages computer hardware and software resources. Examples include Windows, macOS, and Linux.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.982589",
+      "access_count": 0
+    },
+    "cloud computing": {
+      "value": "Cloud computing delivers computing services over the internet including storage, servers, databases, and software on demand.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.983185",
+      "access_count": 0
+    },
+    "jarvis system": {
+      "value": "JARVIS is a personal AI assistant built entirely from scratch without depending on external AI services. It thinks, learns, remembers, and acts.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.983839",
+      "access_count": 2
+    }
+  },
+  "history": {
+    "world war 2": {
+      "value": "World War 2 lasted from 1939 to 1945. It involved most of the world's nations and resulted in approximately 70 to 85 million deaths. Ended with Allied victory.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.984465",
+      "access_count": 0
+    },
+    "world war 1": {
+      "value": "World War 1 lasted from 1914 to 1918. It was triggered by the assassination of Archduke Franz Ferdinand. Resulted in about 20 million deaths.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.985074",
+      "access_count": 0
+    },
+    "ancient egypt": {
+      "value": "Ancient Egypt was one of the world's earliest civilizations, lasting from around 3100 BCE to 30 BCE. Known for pyramids, pharaohs, and hieroglyphics.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.986187",
+      "access_count": 3
+    },
+    "roman empire": {
+      "value": "The Roman Empire was one of the most powerful empires in history, lasting from 27 BCE to 476 CE. At its peak it covered much of Europe, North Africa, and the Middle East.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.986973",
+      "access_count": 0
+    },
+    "french revolution": {
+      "value": "The French Revolution lasted from 1789 to 1799. It overthrew the monarchy and fundamentally changed French society based on ideals of liberty and equality.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.987671",
+      "access_count": 0
+    },
+    "industrial revolution": {
+      "value": "The Industrial Revolution began in Britain around 1760 and transformed manufacturing, agriculture, and society through mechanization.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.988326",
+      "access_count": 0
+    },
+    "moon landing": {
+      "value": "On July 20 1969, NASA astronauts Neil Armstrong and Buzz Aldrin became the first humans to walk on the moon during the Apollo 11 mission.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.988963",
+      "access_count": 0
+    },
+    "internet history": {
+      "value": "The internet evolved from ARPANET developed by the US military in the late 1960s. It became publicly available in the early 1990s.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.989655",
+      "access_count": 0
+    }
+  },
+  "general": {
+    "jarvis": {
+      "value": "JARVIS stands for Just A Rather Very Intelligent System. It is a personal AI assistant built entirely from scratch by its creator.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.990360",
+      "access_count": 0
+    },
+    "breakfast": {
+      "value": "Common breakfast foods include eggs, toast, cereal, oatmeal, fruit, yogurt, and coffee or tea. The best breakfast depends on personal preference and nutritional needs.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.991299",
+      "access_count": 0
+    },
+    "sleep": {
+      "value": "Adults typically need 7 to 9 hours of sleep per night for optimal health and cognitive function.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.991994",
+      "access_count": 0
+    },
+    "water": {
+      "value": "The human body is approximately 60 percent water. Drinking about 8 glasses of water per day is commonly recommended.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.992690",
+      "access_count": 0
+    },
+    "exercise": {
+      "value": "Regular exercise improves physical and mental health. The recommended minimum is 150 minutes of moderate activity per week.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.993364",
+      "access_count": 0
+    },
+    "human body": {
+      "value": "The human body has 206 bones, approximately 37 trillion cells, about 78 organs, and roughly 100 billion neurons in the brain.",
+      "confidence": 1.0,
+      "source": "built_in",
+      "stored_at": "2026-04-05 13:50:54.994218",
+      "access_count": 0
+    }
+  }
+}
